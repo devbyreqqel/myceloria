@@ -1,30 +1,65 @@
 <!doctype html>
-<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Myceloria – pobierz grę</title>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#140c24 radial-gradient(#fff3 1px,transparent 2px) 0 0/48px 48px;color:#f4eeda;font:12px/2 'Press Start 2P',monospace;text-align:center;padding:24px}
-main{max-width:800px;margin:auto}
-h1{font-size:clamp(20px,6vw,44px);color:#ffe27a;text-shadow:4px 4px #c8362e}
-img{max-width:100%;image-rendering:pixelated}
-.box{border:4px solid #f4eeda;box-shadow:8px 8px #000;background:#241640;padding:16px;margin:28px 0}
-a.btn{display:inline-block;background:#3f9b4f;color:#fff;padding:18px 24px;text-decoration:none;border:4px solid #fff;box-shadow:6px 6px #000}
-a.btn:active{transform:translate(6px,6px);box-shadow:none}
-.row{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}.btn{min-width:230px}small{display:block;font-size:9px}
-span.soon{display:inline-block;background:#555064;color:#c9c4d6;padding:18px 24px;border:4px dashed #c9c4d6;cursor:not-allowed}
-.hero{width:128px;animation:hop 1s steps(2) infinite}
-@keyframes hop{50%{transform:translateY(-12px)}}
-@media(prefers-reduced-motion:reduce){.row{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}.btn{min-width:230px}small{display:block;font-size:9px}
-span.soon{display:inline-block;background:#555064;color:#c9c4d6;padding:18px 24px;border:4px dashed #c9c4d6;cursor:not-allowed}
-.hero{animation:none}}
-</style></head><body><main>
-<img class="hero" src="icon.png" alt="Strażnik lasu">
-<h1>MYCELORIA</h1>
-<p>Zbieraj grzyby. Obudź Serce Grzybni.</p>
-<div class="row">
-<a class="btn" href="https://github.com/devbyreqqel/myceloria/releases/latest/download/Myceloria-Setup.exe" download>▼ WINDOWS<small>Pobierz instalator</small></a>
-<a class="btn" href="https://github.com/devbyreqqel/myceloria/releases/latest/download/Myceloria.apk">▼ ANDROID<small>Pobierz APK</small></a>
-</div>
-<div class="box"><img src="screen.png" alt="Zrzut ekranu z gry"></div>
-<div class="box">24 mapy · 6 światów · 20 gatunków grzybów<br>Fabuła po każdej mapie · PL / EN</div>
-</main></body></html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#140c24">
+  <meta name="description" content="Myceloria — zbieraj grzyby, odkrywaj 32 mapy i obudź Serce Grzybni. Pobierz grę na Windows i Android.">
+  <title>Myceloria – pobierz grę</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="links.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-current="page"><img src="icon.png" alt="" width="44" height="44"> MYCELORIA</a>
+    <nav aria-label="Menu główne">
+      <a class="nav-link" href="soundtrack.html">♫ Soundtrack</a>
+      <button class="nav-link discord" type="button" data-platform="discord">Discord</button>
+    </nav>
+  </header>
+  <main>
+    <section class="intro entrance">
+      <h1 class="sr-only">MYCELORIA</h1>
+      <div class="art-frame hero-art"><img src="assets/key_art.png" alt="Myceloria – bohater w pikselowym lesie" width="1920" height="1080" fetchpriority="high"></div>
+      <p class="tagline">Zbieraj grzyby. Obudź Serce Grzybni.</p>
+      <div class="downloads">
+        <a class="btn" href="https://github.com/devbyreqqel/myceloria/releases/latest/download/Myceloria-Setup.exe" download>▼ WINDOWS<small>Pobierz instalator</small></a>
+        <a class="btn" href="https://github.com/devbyreqqel/myceloria/releases/latest/download/Myceloria.apk">▼ ANDROID<small>Pobierz APK</small></a>
+      </div>
+    </section>
+    <section class="box stats entrance" aria-label="Informacje o grze">
+      <div><strong>32</strong> mapy</div>
+      <div><strong>6</strong> światów</div>
+      <div><strong>20</strong> gatunków grzybów</div>
+      <p>Fabuła po każdej mapie · PL / EN</p>
+    </section>
+    <section class="gallery" aria-label="Poznaj Mycelorię">
+      <figure class="box visual-card">
+        <img src="assets/worlds.png" alt="Kolaż sześciu zróżnicowanych światów Mycelorii" width="1920" height="1080" loading="lazy">
+        <figcaption>Odkrywaj światy</figcaption>
+      </figure>
+      <figure class="box visual-card">
+        <img src="assets/cutscene.png" alt="Scena fabularna z bohaterem i sową Uhlą" width="1920" height="1080" loading="lazy">
+        <figcaption>Poznaj historię</figcaption>
+      </figure>
+    </section>
+    <section class="box soundtrack-promo">
+      <img src="assets/banner_1500x500.png" alt="Myceloria – zimowy świat gry" width="1500" height="500" loading="lazy">
+      <div class="promo-copy">
+        <h2>Original Soundtrack</h2>
+        <a class="btn music-btn" href="soundtrack.html">♫ Soundtrack</a>
+      </div>
+    </section>
+  </main>
+  <footer><img class="footer-hero" src="icon.png" alt="" width="48" height="48"><span>MYCELORIA</span></footer>
+  <dialog id="coming-soon" aria-labelledby="modal-title" aria-describedby="modal-message">
+    <div class="modal-inner">
+      <h2 id="modal-title">COMING SOON</h2>
+      <p id="modal-message">Link będzie dostępny wkrótce.</p>
+      <form method="dialog"><button class="btn" autofocus type="submit">OK</button></form>
+    </div>
+  </dialog>
+</body>
+</html>

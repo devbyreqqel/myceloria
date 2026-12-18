@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#140c24">
+  <meta name="description" content="Myceloria Original Soundtrack — wybierz platformę muzyczną.">
+  <title>Myceloria – Original Soundtrack</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="links.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="icon.png" alt="" width="44" height="44"> MYCELORIA</a>
+    <nav aria-label="Menu główne">
+      <a class="nav-link" href="index.html">← Gra</a>
+      <button class="nav-link discord" type="button" data-platform="discord">Discord</button>
+    </nav>
+  </header>
+  <main class="soundtrack-main entrance">
+    <div class="album-frame"><img src="assets/album_cover_3000.png" alt="Okładka albumu Myceloria Original Soundtrack, różowy pikselowy las" width="3000" height="3000" fetchpriority="high"></div>
+    <h1>Original Soundtrack</h1>
+    <p class="platform-intro">Wybierz platformę muzyczną</p>
+    <div class="platform-list" aria-label="Platformy muzyczne">
+      <button class="platform spotify" type="button" data-platform="spotify"><span class="platform-name">Spotify</span><span class="platform-action">COMING SOON</span></button>
+      <button class="platform youtube" type="button" data-platform="youtubeMusic"><span class="platform-name">YouTube Music</span><span class="platform-action">COMING SOON</span></button>
+      <button class="platform apple" type="button" data-platform="appleMusic"><span class="platform-name">Apple Music</span><span class="platform-action">COMING SOON</span></button>
+      <button class="platform tidal" type="button" data-platform="tidal"><span class="platform-name">TIDAL</span><span class="platform-action">COMING SOON</span></button>
+      <button class="platform soundcloud" type="button" data-platform="soundcloud"><span class="platform-name">SoundCloud</span><span class="platform-action">COMING SOON</span></button>
+    </div>
+    <a class="back-link" href="index.html">← Wróć do gry</a>
+  </main>
+  <footer>MYCELORIA</footer>
+  <dialog id="coming-soon" aria-labelledby="modal-title" aria-describedby="modal-message">
+    <div class="modal-inner">
+      <h2 id="modal-title">COMING SOON</h2>
+      <p id="modal-message">Link będzie dostępny wkrótce.</p>
+      <form method="dialog"><button class="btn" autofocus type="submit">OK</button></form>
+    </div>
+  </dialog>
+</body>
+</html>
